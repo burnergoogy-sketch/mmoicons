@@ -1,0 +1,32 @@
+/* Gravecraft — blocky gothic pixel font (v2)
+   Grid: 8px per em. Use font-size in multiples of 8px (8, 16, 24, 32, 48…) for pixel-perfect edges.
+   Weights: 400 Regular (1px strokes), 700 Bold (2px strokes).
+   Extras on private-use codepoints: \E000 heart, \E001 skull, \E002 sword, \E003 coin. */
+@font-face {
+  font-family: 'Gravecraft';
+  src: url('./Gravecraft-Regular.woff2') format('woff2'),
+       url('./Gravecraft-Regular.woff') format('woff'),
+       url('./Gravecraft-Regular.ttf') format('truetype');
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Gravecraft';
+  src: url('./Gravecraft-Bold.woff2') format('woff2'),
+       url('./Gravecraft-Bold.woff') format('woff'),
+       url('./Gravecraft-Bold.ttf') format('truetype');
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+
+.font-gravecraft {
+  font-family: 'Gravecraft', monospace;
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: grayscale;
+  font-smooth: never;
+  font-synthesis: none;        /* never fake-bold; use the real Bold file */
+  text-rendering: optimizeSpeed;
+  letter-spacing: 0;           /* 1px spacing is built into every glyph */
+  line-height: 1.25;
+}
+
+/* Minecraft-style hard drop shadow: 1 font-pixel = 0.125em */
+.font-gravecraft.shadow { text-shadow: 0.125em 0.125em 0 rgba(0,0,0,.85); }
